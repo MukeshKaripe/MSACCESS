@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MSACCESS")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1072add45b238f7db1c6d018c345c279c6faebff")]
 [assembly: System.Reflection.AssemblyProductAttribute("MSACCESS")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MSACCESS")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -13,10 +13,7 @@ builder.Services.AddRazorComponents()
 builder.Services.AddSingleton<ProjectService>();
 
 builder.Services
-    .AddBlazorise(options =>
-    {
-        options.Immediate = true;
-    })
+    .AddBlazorise()
     .AddTailwindProviders()
     .AddFontAwesomeIcons();
 

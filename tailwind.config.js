@@ -1,15 +1,12 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
-    "./**/*.razor",
-    "./**/*.html",
-    "./**/*.cshtml",
-    "./wwwroot/**/*.js"
+    "./Components/**/*.{razor,html,cshtml}",
+    "./Pages/**/*.{razor,html,cshtml}",
+    "./**/*.razor"
   ],
   theme: {
     extend: {},
   },
   plugins: [],
-};
-
-
+}

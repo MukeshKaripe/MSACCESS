@@ -2,8 +2,9 @@
 @tailwind components;
 @tailwind utilities;
 
-/* LMCC Custom Variables */
-:root {
-  --lmcc-sidebar-bg: #ffffff;
-  --lmcc-accent: #0d6efd;
+/* Force include these classes for testing */
+@layer utilities {
+  .test-class {
+    @apply w-full h-16 flex items-center justify-center bg-red-500 text-white;
+  }
 }

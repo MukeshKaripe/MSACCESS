@@ -86,9 +86,6 @@ F:\mukesh\MSACCESS\obj\Debug\net10.0\compressed\10xscuodna-{0}-q0l6q0ewmz-q0l6q0
 F:\mukesh\MSACCESS\obj\Debug\net10.0\compressed\gu5taimb06-{0}-o58lo4r2uj-o58lo4r2uj.gz
 F:\mukesh\MSACCESS\obj\Debug\net10.0\compressed\299tffadvn-{0}-6en5hypow4-6en5hypow4.gz
 F:\mukesh\MSACCESS\obj\Debug\net10.0\compressed\j2ds3yafnj-{0}-djjpwfxul7-djjpwfxul7.gz
-F:\mukesh\MSACCESS\obj\Debug\net10.0\compressed\1d9ek9u9vt-{0}-khy4lop6wu-khy4lop6wu.gz
-F:\mukesh\MSACCESS\obj\Debug\net10.0\compressed\0y4qc1m450-{0}-zhymv202ns-zhymv202ns.gz
-F:\mukesh\MSACCESS\obj\Debug\net10.0\compressed\dee04m9p5m-{0}-40ghglqo7h-40ghglqo7h.gz
 F:\mukesh\MSACCESS\obj\Debug\net10.0\compressed\qrv2hweugs-{0}-bqjiyaj88i-bqjiyaj88i.gz
 F:\mukesh\MSACCESS\obj\Debug\net10.0\compressed\akng1svzkw-{0}-c2jlpeoesf-c2jlpeoesf.gz
 F:\mukesh\MSACCESS\obj\Debug\net10.0\compressed\v6helg000h-{0}-erw9l3u2r3-erw9l3u2r3.gz
@@ -149,3 +146,8 @@ F:\mukesh\MSACCESS\obj\Debug\net10.0\refint\MSACCESS.dll
 F:\mukesh\MSACCESS\obj\Debug\net10.0\MSACCESS.pdb
 F:\mukesh\MSACCESS\obj\Debug\net10.0\MSACCESS.genruntimeconfig.cache
 F:\mukesh\MSACCESS\obj\Debug\net10.0\ref\MSACCESS.dll
+F:\mukesh\MSACCESS\obj\Debug\net10.0\MSACCESS.sourcelink.json
+F:\mukesh\MSACCESS\obj\Debug\net10.0\compressed\1d9ek9u9vt-{0}-9drgmnl7y1-9drgmnl7y1.gz
+F:\mukesh\MSACCESS\obj\Debug\net10.0\compressed\jsh9rubsgi-{0}-ygl38e0en7-ygl38e0en7.gz
+F:\mukesh\MSACCESS\obj\Debug\net10.0\compressed\dee04m9p5m-{0}-a5lzyk6go7-a5lzyk6go7.gz
+F:\mukesh\MSACCESS\obj\Debug\net10.0\compressed\0y4qc1m450-{0}-pwl2qkmau2-pwl2qkmau2.gz

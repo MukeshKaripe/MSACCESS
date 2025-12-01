@@ -1,28 +1,30 @@
-﻿<div class="top-row ps-3 navbar navbar-dark">
-    <div class="container-fluid">
-        <a class="navbar-brand" href="">MSACCESS</a>
-    </div>
+﻿<div class="top-row  navbar navbar-dark flex w-full">
+   
+        <!-- <a class="navbar-brand" href="">MSACCESS</a> -->
+         <div class="w-[100%] ps-3 flex items-center py-3">
+            <img src="logo.png" class="h-10" width="100px" height="100px" />
+        </div>
+    
 </div>
 
-<input type="checkbox" title="Navigation menu" class="navbar-toggler" />
-
-<div class="nav-scrollable" onclick="document.querySelector('.navbar-toggler').click()">
+<div class="nav-scrollable p-3" onclick="document.querySelector('.navbar-toggler').click()">
     <nav class="nav flex-column">
         <div class="nav-item px-3">
             <NavLink class="nav-link" href="" Match="NavLinkMatch.All">
-                <span class="bi bi-house-door-fill-nav-menu" aria-hidden="true"></span> Home
+                <!-- <span class="bi bi-house-door-fill-nav-menu" aria-hidden="true"></span> Home -->
+                 <i class="fa-solid fa-gauge mr-3"></i> Dashboard
             </NavLink>
         </div>
 
         <div class="nav-item px-3">
             <NavLink class="nav-link" href="counter">
-                <span class="bi bi-plus-square-fill-nav-menu" aria-hidden="true"></span> Counter
+                <i class="fa-solid fa-table mr-3"></i> Projects
             </NavLink>
         </div>
 
         <div class="nav-item px-3">
             <NavLink class="nav-link" href="weather">
-                <span class="bi bi-list-nested-nav-menu" aria-hidden="true"></span> Weather
+                <i class="fa-solid fa-user mr-3"></i> Owner
             </NavLink>
         </div>
     </nav>
